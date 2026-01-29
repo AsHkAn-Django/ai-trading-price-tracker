@@ -1,0 +1,13 @@
+project.md
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+output/*.csv
+output/*.png
+.qodo
+4_week_hybrid_plan.md
+.venv
+last_success.json
+app.log
